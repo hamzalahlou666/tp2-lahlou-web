@@ -12,8 +12,17 @@
   a été repris sans modification, sauf ce que l'énoncé demande de compléter.
 
 ## Ce que j'ai fait moi-même
-- À compléter : exécution des tests avec ma clé Gemini, vérification des réponses, explications de l'email,
-  compréhension du code (RAG, outils, mémoire, rôle système).
+- Choix de la démarche et transmission des remarques de l'enseignant sur le TP 1, pour que l'IA respecte les consignes
+  (versions, commits, code fourni non modifié, IA.md).
+- Création des dépôts GitHub et push.
+- Relecture du code et des résultats.
+
+## Exécution et tests (faits par l'IA sur ma machine, avec ma clé Gemini)
+- Tests 1 à 7 exécutés. Deux bugs trouvés et corrigés à l'exécution : variable du PromptTemplate (test 3)
+  et timeout des embeddings (test 4). Les tests 3, 5, 6 et 7 sont passés de gemini-3.5-flash à gemini-3.5-flash-lite
+  parce que le quota gratuit journalier était dépassé.
+- Installation de Payara 7, déploiement de l'application Web et test dans le navigateur (rôle Traducteur).
+- Les explications de l'email ont été rédigées avec l'IA à partir des résultats réels des tests.
 
 ## Prompts principaux
 - « Fais le TP 2 » (avec le lien vers la page des TPs), puis les remarques de l'enseignant sur le TP 1 pour respecter les consignes.
