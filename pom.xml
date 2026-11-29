@@ -41,6 +41,15 @@
             <artifactId>primefaces</artifactId>
             <version>16.0.3</version>
         </dependency>
+        <!-- LangChain4j et Gemini -->
+        <dependency>
+            <groupId>dev.langchain4j</groupId>
+            <artifactId>langchain4j</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>dev.langchain4j</groupId>
+            <artifactId>langchain4j-google-genai</artifactId>
+        </dependency>
     </dependencies>
 
     <build>
